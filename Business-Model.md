@@ -1,1 +1,13 @@
-Business Model
+# Product Vision
+
+Going out is fun. Planning trips and hangovers isn't. Many people have seen that lots of trips end up getting cancelled due to organization related issues. Examples of such problems would be availability conflicts and unfair bill splitting that leaves lingering resentment.
+
+An application that helps groups organize (and visualize) itineraries, activities, preferences, availability and shared expenses. With our app, people will be able to register themselves, create plans for future trips, manage those plans by adding/removing people/places amongst other features aiming at improving organization and standardizing the decision making process.
+
+# Features and Assumptions
+
+- **Interactive Portugal Map:** Users can click anywhere on the map to drop a pin and tag it as a Stay, a Visit, an Activity, Food or a Meeting Point.
+- **Date Consensus:** The user who organizes the trip proposes various dates where members indicate their availabilities and the system automatically determines the best dates for the trip.
+- **Voting on member promosed events:** Members can vote on other proposals by other members on activities for a specific trip date.
+- **Events Timeline:** Members can see a timeline of all the events of the trip to make it easier for them to see the overview of the trip.
+- **Expense Spliter:** When an event requires payment, every member is automatically assigned their specific coverage of the amount.
