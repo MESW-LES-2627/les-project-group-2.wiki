@@ -11,3 +11,17 @@ An application that helps groups organize (and visualize) itineraries, activitie
 - **Voting on member promosed events:** Members can vote on other proposals by other members on activities for a specific trip date.
 - **Events Timeline:** Members can see a timeline of all the events of the trip to make it easier for them to see the overview of the trip.
 - **Expense Spliter:** When an event requires payment, every member is automatically assigned their specific coverage of the amount.
+
+# Definition of Done
+
+A Task/Feature is considered complete when all off the following conditions are satisfied: 
+
+- The feature compiles with no warnings/errors
+- The feature corresponds to an issue/user story on the project board 
+- The feature behaves as specified on the above referred user story
+- The feature has tests
+- All of the feature's tests are passing 
+- The project with the new feature has a line coverage of, at least, 90%.
+- The Feature as approved by, at least, one other member of the team
+- Every function has a doxygen style comment above it 
+- Occasional general comments can be sparsely found enlightening complex implementation details
