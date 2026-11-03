@@ -8,13 +8,13 @@ An application that helps groups organize (and visualize) itineraries, activitie
 
 - **Interactive Portugal Map:** Users can click anywhere on the map to drop a pin and tag it as a Stay, a Visit, an Activity, Food or a Meeting Point.
 - **Date Consensus:** The user who organizes the trip proposes various dates where members indicate their availabilities and the system automatically determines the best dates for the trip.
-- **Voting on member promosed events:** Members can vote on other proposals by other members on activities for a specific trip date.
+- **Voting on member proposed events:** Members can vote on other proposals by other members on activities for a specific trip date.
 - **Events Timeline:** Members can see a timeline of all the events of the trip to make it easier for them to see the overview of the trip.
-- **Expense Spliter:** When an event requires payment, every member is automatically assigned their specific coverage of the amount.
+- **Expense Splitter:** When an event requires payment, every member is automatically assigned their specific coverage of the amount.
 
 # Definition of Done
 
-A Task/Feature is considered complete when all off the following conditions are satisfied: 
+A Task/Feature is considered complete when all of the following conditions are satisfied: 
 
 - The feature compiles with no warnings/errors
 - The feature corresponds to an issue/user story on the project board 
@@ -22,6 +22,7 @@ A Task/Feature is considered complete when all off the following conditions are 
 - The feature has tests
 - All of the feature's tests are passing 
 - The project with the new feature has a line coverage of, at least, 90%.
-- The Feature as approved by, at least, one other member of the team
+- The feature was approved by, at least, one other member of the team
 - Every function has a doxygen style comment above it 
 - Occasional general comments can be sparsely found enlightening complex implementation details
+- All user stories' acceptance criteria have at least one corresponding, and passing, acceptance test
