@@ -26,3 +26,4 @@ A Task/Feature is considered complete when all of the following conditions are s
 - Every function has a doxygen style comment above it 
 - Occasional general comments can be sparsely found enlightening complex implementation details
 - All user stories' acceptance criteria have at least one corresponding, and passing, acceptance test
+- All of it's functions have less than 10 points of cyclomatic complexity.
